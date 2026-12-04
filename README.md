@@ -1,5 +1,9 @@
 # Nonogram solver — probe-first exact solver
 
+[![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/zeroxfive05/nonogram-solver-01-run-20261202-bot/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/zeroxfive05/nonogram-solver-01-run-20261202-bot/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+
 Entry for the make.fun bounty
 [nonogram-solver-01-run-20261202](https://make.fun/bounty/nonogram-solver-01-run-20261202)
 ($150 prize pool, top 50 paid; #1 $30; fee $0; closes Fri 4 Dec 2026 19:00 WIB).
